@@ -30,7 +30,15 @@ Faites :
 N <- 100
 ```
 
+### Comment utiliser Git Bash ?
 
+Une fois Git Bash installé, suivre les étapes de ce guide : http://rogerdudler.github.io/git-guide/index.fr.html
+```bash
+git clone https://github.com/kkmm001/StatApp-Collaborative-Filtering #cloner un dépôt
+git add file.R # ajouter le fichier
+git commit -m "Commentaires" 
+git push origin master 
+```
 
 
 
