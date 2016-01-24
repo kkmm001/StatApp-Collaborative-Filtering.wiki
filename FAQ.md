@@ -17,24 +17,25 @@ time.taken
 ```
 > pensez à retirer ces morceaux de code lorsque vous les publiez sous github.
 
-### Faut-il utiliser les = ou les <-
+### Bash 101
 
-Je ne sais pour quelle raison, mais on m'a toujours dit (et j'ai toujours lu), qu'il fallait utiliser les <-.
-Donc, au lieu de faire : 
-```R
-N = 100
+```bash
+pwd # afficher le dossier courant
+cd repository # se déplacer dans le dossier repository
+ls # lister les éléments présents dans le dossier courant
 ```
-Faites : 
-
-```R
-N <- 100
-```
-
 ### Comment utiliser Git Bash ?
 
-Une fois Git Bash installé, suivre les étapes de ce guide : http://rogerdudler.github.io/git-guide/index.fr.html
+Pour une première utilisation, il est nécessaire de faire les deux étapes suivants : 
 ```bash
+git config --global user.name "YOUR NAME"
+git config --global user.email "YOUR EMAIL ADDRESS"
+```
+Puis, il faut cloner le travail à chaque fois que l'on souhaite apporter des modifications : 
+```bash
+cd repository # se déplacer dans le dossier approprié
 git clone https://github.com/kkmm001/StatApp-Collaborative-Filtering #cloner un dépôt
+cd StatApp-Collaborative-Filtering # se déplacer dans le dossier cloné
 git add file.R # ajouter le fichier
 git commit -m "Commentaires" 
 git push origin master 
