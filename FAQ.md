@@ -17,6 +17,22 @@ time.taken
 ```
 > pensez à retirer ces morceaux de code lorsque vous les publiez sous github.
 
+### Etudier une fonction entière
+
+Pour déterminer la répartition du temps d'exécution d'une fonction : 
+
+```R
+install.packages("proftools")
+library(proftools)
+
+Rprof("tmp.out")
+fct = fonction_a_tester(arg1, arg2)
+Rprof()
+
+flatProfile(readProfileData("tmp.out"))
+```
+
+
 ### Bash 101
 
 ```bash
