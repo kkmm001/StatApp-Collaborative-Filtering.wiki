@@ -57,6 +57,12 @@ git commit -m "Commentaires"
 git push origin master 
 ```
 
+### Détecter les fichiers modifiés
+```bash
+gitk
+```
+Dans la fenêtre qui vient de s'ouvrir, cliquez sur le rond rouge en haut à gauche. Les changements apparaissent en rouge et en vert en bas à gauche.
+
 
 
 
